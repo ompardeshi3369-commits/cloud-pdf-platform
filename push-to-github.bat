@@ -1,21 +1,16 @@
 @echo off
-title Push Project to GitHub
+title Push Updates to GitHub
 echo ========================================================
-echo         Push Cloud Project to Your GitHub Repo
+echo         Pushing Clean Codebase to GitHub
 echo ========================================================
 echo.
-git branch -M main
-echo Pushing your local code to GitHub (overwriting default repo files)...
-echo.
-git push -u origin main --force
+git push origin main
 echo.
 if errorlevel 1 (
-    echo.
-    echo If prompted to sign in, please complete sign-in in your browser window.
+    echo If needed, use: git push origin main --force
 ) else (
-    echo.
     echo ========================================================
-    echo   Successfully pushed your project to GitHub!
+    echo      Successfully pushed latest changes to GitHub!
     echo ========================================================
 )
 echo.
