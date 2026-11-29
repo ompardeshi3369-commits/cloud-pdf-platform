@@ -127,7 +127,7 @@ const HeroSection = () => {
               </span>
             </motion.a>
             <motion.a
-              href="/cloud"
+              href="#/cloud"
               whileHover={{ scale: 1.04 }}
               whileTap={{ scale: 0.97 }}
               className="inline-flex items-center gap-2 rounded-2xl border border-primary-foreground/25 px-8 py-4 font-bold text-primary-foreground text-lg backdrop-blur-xl bg-primary-foreground/10 hover:bg-primary-foreground/20 transition-all duration-300 shadow-md"
