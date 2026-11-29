@@ -2,7 +2,6 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Mail, Lock, FileText } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
-import { lovable } from "@/integrations/lovable/index";
 import { useToast } from "@/hooks/use-toast";
 
 interface LoginModalProps {
@@ -31,10 +30,13 @@ const LoginModal = ({ open, onClose }: LoginModalProps) => {
   };
 
   const handleGoogle = async () => {
-    const { error } = await lovable.auth.signInWithOAuth("google", {
-      redirect_uri: window.location.origin,
+    const { error } = await supabase.auth.signInWithOAuth({
+      provider: "google",
+      options: {
+        redirectTo: window.location.origin,
+      },
     });
-    if (error) toast({ title: "Error", description: String(error), variant: "destructive" });
+    if (error) toast({ title: "Error", description: error.message, variant: "destructive" });
   };
 
   return (
