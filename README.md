@@ -116,5 +116,15 @@ This platform strictly adheres to the National Institute of Standards and Techno
 
 ---
 
+## 👥 Project Team & Contributors
+
+| Member Name | Role / Responsibility | GitHub Profile |
+| :--- | :--- | :--- |
+| **Om Pardeshi** | Cloud Architecture & Serverless FaaS Integration | [@ompardeshi3369-commits](https://github.com/ompardeshi3369-commits) |
+| **Group Member 2** | Cloud Database (BaaS) & Security Policies (RLS) | [@username](https://github.com/) |
+| **Group Member 3** | Frontend Client & Cloud Telemetry Console | [@username](https://github.com/) |
+
+---
+
 ## 📄 License
 MIT License. Built for Cloud Computing Academic Project Evaluation.
